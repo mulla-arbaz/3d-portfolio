@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Arbaz Mulla monogram</title>
+  <desc id="desc">A minimal geometric AM monogram with a single orange accent point.</desc>
+
+  <circle cx="128" cy="128" r="118" fill="#F7F6F1"/>
+  <circle cx="128" cy="128" r="116" fill="none" stroke="#10100F" stroke-opacity=".10" stroke-width="2"/>
+
+  <!-- A and M share one edge to create a compact interface-inspired ligature. -->
+  <path
+    d="M52 175 91 76l38 99M70 133h43M127 175V82l33 55 34-55v93"
+    fill="none"
+    stroke="#10100F"
+    stroke-width="16"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Accent point mirrors the orange full stop in the website typography. -->
+  <circle cx="194" cy="59" r="11" fill="#FF5B35"/>
+</svg>

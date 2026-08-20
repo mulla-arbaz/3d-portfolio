@@ -1,0 +1,17 @@
+@use '../abstracts/variables' as *;
+
+.page-content {
+  position: relative;
+  z-index: 1;
+  background: var(--black);
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 38px 90px rgba(0, 0, 0, .58);
+  will-change: transform;
+
+  .contact-curtain { border-radius: 0 0 16px 16px; }
+}
+
+@media (max-width: $breakpoint-mobile) {
+  .page-content,
+  .page-content .contact-curtain { border-radius: 0 0 14px 14px; }
+}

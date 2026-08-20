@@ -1,0 +1,14 @@
+.performance-band { min-height: 650px; padding: 100px 8vw; position: relative; overflow: hidden; display: grid; grid-template-columns: 1fr .8fr .7fr; align-items: center; gap: 6vw; color: var(--white); background: var(--blue); }
+.performance-band::before { content: ''; position: absolute; inset: 0; opacity: .22; background-image: radial-gradient(rgba(255,255,255,.7) .6px, transparent .6px); background-size: 10px 10px; }
+.performance-band > * { position: relative; z-index: 1; }
+.performance-copy > span { font-size: var(--font-caption); letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.performance-copy h2 { font-size: clamp(5rem, 10vw, 11rem); letter-spacing: -.09em; line-height: .7; margin: 55px 0 45px; display: flex; align-items: center; }
+.performance-copy h2 i { font-style: normal; }.performance-copy h2 i:first-child { color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.7); }.performance-copy h2 b { color: var(--lime); font-size: .4em; margin: 0 15px; }
+.performance-copy p { color: rgba(255,255,255,.68); font-size: 11px; line-height: 1.8; max-width: 450px; }
+.speed-dial { width: min(28vw, 330px); aspect-ratio: 1; position: relative; display: grid; place-items: center; }
+.speed-dial svg { position: absolute; width: 100%; height: 100%; transform: rotate(-90deg); }
+.speed-dial circle { fill: none; stroke: rgba(255,255,255,.18); stroke-width: 2; }
+.speed-dial .dial-progress { stroke: var(--lime); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 584; stroke-dashoffset: 584; filter: drop-shadow(0 0 6px rgba(198,255,59,.5)); }
+.speed-dial div { text-align: center; }.speed-dial strong { display: block; font-size: clamp(4.5rem,8vw,8rem); line-height: .8; letter-spacing: -.08em; }.speed-dial div span { display: block; font-size: var(--font-caption); letter-spacing: .2em; margin-top: 16px; }.speed-dial small { position: absolute; bottom: 11%; padding: 6px 10px; color: var(--ink); background: var(--lime); border-radius: 20px; font-size: var(--font-caption); text-transform: uppercase; letter-spacing: .13em; }
+.mobile-score { min-height: 230px; padding-left: 30px; border-left: 1px solid rgba(255,255,255,.25); display: flex; flex-direction: column; justify-content: space-between; }
+.mobile-score > span { font-size: var(--font-caption); letter-spacing: .17em; text-transform: uppercase; }.mobile-score strong { display: block; font-size: clamp(2rem, 4vw, 4rem); white-space: nowrap; letter-spacing: -.06em; }.mobile-score strong i { color: var(--lime); font-style: normal; }.mobile-score small { color: rgba(255,255,255,.6); font-size: var(--font-caption); text-transform: uppercase; letter-spacing: .15em; }
